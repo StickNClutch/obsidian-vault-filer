@@ -1,0 +1,23 @@
+{
+  "name": "obsidian-vault-filer",
+  "version": "0.1.0",
+  "description": "Classifies files using an LLM and routes them into a Johnny Decimal vault structure.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+  },
+  "keywords": [],
+  "author": "faust",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.24.0",
+    "obsidian": "latest",
+    "tslib": "2.8.1",
+    "typescript": "5.7.2"
+  },
+  "dependencies": {
+    "pdf-parse": "^1.1.1"
+  }
+}

@@ -1,0 +1,193 @@
+/* Vault Filer Modal */
+
+.vault-filer-modal {
+  max-width: 850px;
+  max-height: 80vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.vault-filer-header {
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  margin-bottom: 8px;
+}
+
+.vault-filer-header h2 {
+  margin: 0 0 4px 0;
+}
+
+.vault-filer-summary {
+  color: var(--text-muted);
+  font-size: 0.9em;
+  margin: 0 0 8px 0;
+}
+
+.vault-filer-bulk-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.vault-filer-bulk-actions button {
+  font-size: 0.85em;
+  padding: 4px 12px;
+}
+
+/* File List */
+.vault-filer-list {
+  flex: 1;
+  overflow-y: auto;
+  min-height: 200px;
+}
+
+/* Row */
+.vault-filer-row {
+  border-bottom: 1px solid var(--background-modifier-border);
+  padding: 8px 0;
+}
+
+.vault-filer-row:last-child {
+  border-bottom: none;
+}
+
+.vault-filer-row-main {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.vault-filer-row-main input[type="checkbox"] {
+  flex-shrink: 0;
+}
+
+.vault-filer-row-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.vault-filer-row-file {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 2px;
+}
+
+.vault-filer-filename {
+  font-family: var(--font-monospace);
+  font-size: 0.9em;
+  font-weight: 600;
+  word-break: break-all;
+}
+
+.vault-filer-arrow {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.vault-filer-destination {
+  font-family: var(--font-monospace);
+  font-size: 0.85em;
+  color: var(--text-accent);
+  cursor: pointer;
+  word-break: break-all;
+}
+
+.vault-filer-destination:hover {
+  text-decoration: underline;
+}
+
+.vault-filer-destination-input {
+  font-family: var(--font-monospace);
+  font-size: 0.85em;
+  width: 100%;
+  padding: 2px 4px;
+  border: 1px solid var(--interactive-accent);
+  border-radius: 3px;
+  background: var(--background-primary);
+  color: var(--text-normal);
+}
+
+/* Badges */
+.vault-filer-badges {
+  display: flex;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.vault-filer-badge {
+  font-size: 0.75em;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.vault-filer-confidence-high {
+  background: var(--background-modifier-success);
+  color: var(--text-on-accent);
+}
+
+.vault-filer-confidence-medium {
+  background: hsl(40, 80%, 45%);
+  color: white;
+}
+
+.vault-filer-confidence-low {
+  background: var(--background-modifier-error);
+  color: white;
+}
+
+.vault-filer-action-move {
+  background: var(--background-modifier-border);
+  color: var(--text-muted);
+}
+
+.vault-filer-action-create {
+  background: hsl(210, 60%, 45%);
+  color: white;
+}
+
+.vault-filer-action-unfiled {
+  background: var(--background-modifier-error);
+  color: white;
+}
+
+/* Reasoning */
+.vault-filer-reasoning-toggle {
+  font-size: 0.8em;
+  color: var(--text-faint);
+  cursor: pointer;
+  margin-left: 4px;
+}
+
+.vault-filer-reasoning-toggle:hover {
+  color: var(--text-accent);
+}
+
+.vault-filer-reasoning {
+  padding: 4px 0 0 28px;
+  font-size: 0.85em;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+/* Footer */
+.vault-filer-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 12px;
+  border-top: 1px solid var(--background-modifier-border);
+  margin-top: 8px;
+}
+
+.vault-filer-count {
+  font-size: 0.9em;
+  color: var(--text-muted);
+}
+
+.vault-filer-footer-buttons {
+  display: flex;
+  gap: 8px;
+}

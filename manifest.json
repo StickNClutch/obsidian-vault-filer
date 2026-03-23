@@ -1,0 +1,9 @@
+{
+  "id": "vault-filer",
+  "name": "Vault Filer",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Classifies files using an LLM and routes them into a Johnny Decimal vault structure.",
+  "author": "faust",
+  "isDesktopOnly": false
+}
